@@ -1,0 +1,9 @@
+{
+    "name": "user/add-user",
+    "autoload": {
+        "psr-4": {
+            "User\\AddUsers\\": "src/"
+        }
+    },
+    "require": {}
+}
